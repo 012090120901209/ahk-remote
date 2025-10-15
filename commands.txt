@@ -1,0 +1,2 @@
+msgbox,Hello from test script
+exit
